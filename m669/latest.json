@@ -1,6 +1,6 @@
 {
-  "ver_code": 401204,
-  "ver_str": "4.1.204",
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.204.tmota/M669v4.1.204.tmota",
-  "changelog": "Guncelleme notlari"
+  "ver_code": 401208,
+  "ver_str": "4.1.208",
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.208.tmota/M669v4.1.208.tmota",
+  "changelog": "Dokunmatik ekran parazit koruması güçlendirildi. Genel kararlılık iyileştirmeleri."
 }
