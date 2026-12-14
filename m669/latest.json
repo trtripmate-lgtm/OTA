@@ -1,6 +1,6 @@
 ﻿{
-  "ver_code": 401211,
-  "ver_str": "4.1.211",
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.211/M669v4.1.211.tmota",
-  "changelog": "Acilis fade-in (0.07 sn), one alinmis acilis sesi, Kamera+Kayit oncelikli baslangic ve 55ms ghost-touch korumasi."
+  "ver_code": 401212,
+  "ver_str": "4.1.212",
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.212/M669v4.1.212.tmota",
+  "changelog": "Acilis siralamasi vtable boyut duzeltmesi (AwLinkMedia/AwVIClient)."
 }
