@@ -1,4 +1,4 @@
-﻿{
+{
     "m669":  {
                  "name":  "Ride Play Elite 2026 (M669)",
                  "ver":  "4.1.212",
@@ -15,5 +15,13 @@
                "file":  "v3_full_img.upgrade.gz",
                "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/V3_2026/v3_full_img.upgrade.gz",
                "sha256":  "6f8e6f55f63bd45c2cc113a2185716cf0379830d6db3e865d7430bdb4c038c15"
-           }
+           },
+    "m668":  {
+                 "name":  "Ride Play Elite (M668)",
+                 "ver":  "1.0.0-stock",
+                 "mode":  "raw_master",
+                 "file":  "m668_master.bin.gz",
+                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M668_Stock/m668_master.bin.gz",
+                 "sha256":  "12b2d1547a8424b16f135b928121b2573084d3085200fc713423f06197a26c71"
+             }
 }
