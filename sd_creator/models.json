@@ -1,19 +1,19 @@
-{
-  "m669": {
-    "name": "Ride Play Elite 2026 (M669)",
-    "ver": "4.1.211",
-    "mode": "raw_master",
-    "file": "m669_master.bin.gz",
-    "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.211/m669_master.bin.gz",
-    "sha256": ""
-  },
-  "v3": {
-    "name": "Ride Play Basic 2026 (V3)",
-    "ver": "1.0.0",
-    "mode": "fat32_file",
-    "target_name": "full_img.upgrade",
-    "file": "v3_full_img.upgrade.gz",
-    "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/V3_2026/v3_full_img.upgrade.gz",
-    "sha256": "6f8e6f55f63bd45c2cc113a2185716cf0379830d6db3e865d7430bdb4c038c15"
-  }
+﻿{
+    "m669":  {
+                 "name":  "Ride Play Elite 2026 (M669)",
+                 "ver":  "4.1.211",
+                 "mode":  "raw_master",
+                 "file":  "m669_master.bin.gz",
+                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.211/m669_master.bin.gz",
+                 "sha256":  null
+             },
+    "v3":  {
+               "name":  "Ride Play Basic 2026 (V3)",
+               "ver":  "1.0.0",
+               "mode":  "fat32_file",
+               "target_name":  "full_img.upgrade",
+               "file":  "v3_full_img.upgrade.gz",
+               "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/V3_2026/v3_full_img.upgrade.gz",
+               "sha256":  "6f8e6f55f63bd45c2cc113a2185716cf0379830d6db3e865d7430bdb4c038c15"
+           }
 }
