@@ -5,7 +5,7 @@
                  "mode":  "raw_master",
                  "file":  "m669_master.bin.gz",
                  "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.211/m669_master.bin.gz",
-                 "sha256":  null
+                 "sha256":  "d49d25ebcbb55b385a9d8f1dddef9818e160274029f84de8dcdf136e2813086d"
              },
     "v3":  {
                "name":  "Ride Play Basic 2026 (V3)",
