@@ -1,11 +1,11 @@
 {
     "m669":  {
                  "name":  "Ride Play Elite 2026 (M669)",
-                 "ver":  "4.1.212",
+                 "ver":  "4.1.220",
                  "mode":  "raw_master",
                  "file":  "m669_master.bin.gz",
-                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.212/m669_master.bin.gz",
-                 "sha256":  "a418b7922fc6fa954ecb9389e075a640e55f6840f84488d9e20a1ec78357a27d",
+                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.220/m669_master.bin.gz",
+                 "sha256":  "ccda9b7c1c01cf033209119b43fc11bfb2668b96e2861d64dc390a5fa5918e29",
                  "installer_url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669_Installer/M669_TMOS_INSTALLER.img"
              },
     "v3":  {
