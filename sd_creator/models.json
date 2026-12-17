@@ -1,31 +1,32 @@
 {
-    "m669": {
-        "name": "Ride Play Elite 2026 (M669)",
-        "ver": "4.1.212",
-        "mode": "raw_master",
-        "file": "m669_master.bin.gz",
-        "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.212/m669_master.bin.gz",
-        "sha256": "a418b7922fc6fa954ecb9389e075a640e55f6840f84488d9e20a1ec78357a27d"
-    },
-    "v3": {
-        "name": "Ride Play Basic V3 (M535 TMOS)",
-        "ver": "1.2.1",
-        "mode": "fat32_file",
-        "target_name": "usr.upgrade",
-        "file": "M535v1.2.1_usr.upgrade",
-        "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/M535v1.2.1_usr.upgrade",
-        "sha256": "a312c57dc94f693cc14e3db8fdb62ee05ba7097c84a63fe5168ae7955425d303",
-        "rootfs_file": "M535_rootfs_clean.sqfs",
-        "rootfs_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/M535_rootfs_clean.sqfs",
-        "rootfs_sha256": "4226aabfefbc38deb77dd3de7f6d7e29e023be84d063bcffb8e4d17386767fc9",
-        "flasher_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/mtd_flash"
-    },
-    "m668": {
-        "name": "Ride Play Elite (M668)",
-        "ver": "1.0.0-stock",
-        "mode": "raw_master",
-        "file": "m668_master.bin.gz",
-        "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M668_Stock/m668_master.bin.gz",
-        "sha256": "12b2d1547a8424b16f135b928121b2573084d3085200fc713423f06197a26c71"
-    }
+    "m669":  {
+                 "name":  "Ride Play Elite 2026 (M669)",
+                 "ver":  "4.1.212",
+                 "mode":  "raw_master",
+                 "file":  "m669_master.bin.gz",
+                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.212/m669_master.bin.gz",
+                 "sha256":  "a418b7922fc6fa954ecb9389e075a640e55f6840f84488d9e20a1ec78357a27d",
+                 "installer_url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669_Installer/M669_TMOS_INSTALLER.img"
+             },
+    "v3":  {
+               "name":  "Ride Play Basic V3 (M535 TMOS)",
+               "ver":  "1.1.2",
+               "mode":  "fat32_file",
+               "target_name":  "usr.upgrade",
+               "file":  "M535v1.1.2_usr.upgrade",
+               "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.1.2/M535v1.1.2_usr.upgrade",
+               "sha256":  "c467c8c15abc1bd91523598290db803b581710936200ea83ddf7d302e12e6da5",
+               "rootfs_file":  "M535_rootfs_clean.sqfs",
+               "rootfs_url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.1.2/M535_rootfs_clean.sqfs",
+               "rootfs_sha256":  "4226aabfefbc38deb77dd3de7f6d7e29e023be84d063bcffb8e4d17386767fc9",
+               "flasher_url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.1.2/mtd_flash"
+           },
+    "m668":  {
+                 "name":  "Ride Play Elite (M668)",
+                 "ver":  "1.0.0-stock",
+                 "mode":  "raw_master",
+                 "file":  "m668_master.bin.gz",
+                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M668_Stock/m668_master.bin.gz",
+                 "sha256":  "12b2d1547a8424b16f135b928121b2573084d3085200fc713423f06197a26c71"
+             }
 }
