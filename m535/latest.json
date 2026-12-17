@@ -1,6 +1,9 @@
 {
-  "ver_code": 100102,
-  "ver_str": "1.1.2",
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.1.2/M535v1.1.2_usr.upgrade",
-  "changelog": "5 yeni V3 Flagship Gece/Gunduz temasi (Ufuk varsayilan, Lamba Saat Nixie, Otoyol, Motorsport, Teknik Cizim), canli 480x270 tema onizleme ve standart Trip Mate logosu (v1.1.2)."
+  "ver_code": 100200,
+  "ver_str": "1.2.0",
+  "min_base_ver": 100200,
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.0/M535v1.2.0_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.0/M535v1.2.0_app.gz",
+  "app_sha256": "96f08a40853e728f7f259bbfbc2334dfba5b55e084a4abb71c7b5c5cfc0677ea",
+  "changelog": "2-katmanli Hibrit A/B OTA mimarisi (v1.2.0): 277 KB hizli TMOS guncelleme, SHA-256 dogrulama ve otomatik 15sn crash rollback."
 }
