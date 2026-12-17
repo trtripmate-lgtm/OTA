@@ -9,16 +9,16 @@
     },
     "v3": {
         "name": "Ride Play Basic V3 (M535 TMOS)",
-        "ver": "1.2.0",
+        "ver": "1.2.1",
         "mode": "fat32_file",
         "target_name": "usr.upgrade",
-        "file": "M535v1.2.0_usr.upgrade",
-        "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.0/M535v1.2.0_usr.upgrade",
-        "sha256": "ba2a47642b8212306b58f50fd455f4c1fb63ad2e38a4ba765430538f509bf922",
+        "file": "M535v1.2.1_usr.upgrade",
+        "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/M535v1.2.1_usr.upgrade",
+        "sha256": "a312c57dc94f693cc14e3db8fdb62ee05ba7097c84a63fe5168ae7955425d303",
         "rootfs_file": "M535_rootfs_clean.sqfs",
-        "rootfs_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.0/M535_rootfs_clean.sqfs",
+        "rootfs_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/M535_rootfs_clean.sqfs",
         "rootfs_sha256": "4226aabfefbc38deb77dd3de7f6d7e29e023be84d063bcffb8e4d17386767fc9",
-        "flasher_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.0/mtd_flash"
+        "flasher_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/mtd_flash"
     },
     "m668": {
         "name": "Ride Play Elite (M668)",
