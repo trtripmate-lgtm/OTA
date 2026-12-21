@@ -1,6 +1,6 @@
 {
-  "ver_code": 401221,
-  "ver_str": "4.1.221",
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.221/M669v4.1.221.tmota",
-  "changelog": "tmos_click tiklama sesi + bolunmus ekran CarPlay oturum yenileme ve katman duzeltmesi."
+    "ver_code":  401222,
+    "ver_str":  "4.1.222",
+    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.222/M669v4.1.222.tmota",
+    "changelog":  "Bolunmus ekran CarPlay/kamera katman duzeltmesi + OTA hata kodu ekrani"
 }
