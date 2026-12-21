@@ -1,6 +1,6 @@
 {
-    "ver_code":  401223,
-    "ver_str":  "4.1.223",
-    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.223/M669v4.1.223.tmota",
-    "changelog":  "Tek-reboot OTA yukleyici, guvenli SD unmount"
+    "ver_code":  401224,
+    "ver_str":  "4.1.224",
+    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.224/M669v4.1.224.tmota",
+    "changelog":  "Bolunmus ekran prev_mode.xml katman duzeltmesi"
 }
