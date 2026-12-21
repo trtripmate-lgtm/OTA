@@ -1,6 +1,6 @@
 {
-  "ver_code": 401220,
-  "ver_str": "4.1.220",
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.220/M669v4.1.220.tmota",
-  "changelog": "Gelismis ghost-touch filtresi (12px kenar + EMI patlama), Cift Modlu Test, TM Kokpit TPMS/Mola secenekleri ve Mola Hatirlaticisi."
+  "ver_code": 401221,
+  "ver_str": "4.1.221",
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.221/M669v4.1.221.tmota",
+  "changelog": "tmos_click tiklama sesi + bolunmus ekran CarPlay oturum yenileme ve katman duzeltmesi."
 }
