@@ -1,6 +1,6 @@
 {
-    "ver_code":  401221,
-    "ver_str":  "4.1.221",
-    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.221/M669v4.1.221.tmota",
-    "changelog":  "Geri alma: kararli M669v4.1.221"
+    "ver_code":  401222,
+    "ver_str":  "4.1.222",
+    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.222/M669v4.1.222.tmota",
+    "changelog":  "OTA yukleyici hata kodu ekrani (guvenli erken onyukleme)"
 }
