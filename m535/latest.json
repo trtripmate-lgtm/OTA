@@ -1,9 +1,9 @@
 {
-  "ver_code": 100206,
-  "ver_str": "1.2.6",
-  "min_base_ver": 100206,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.6/M535v1.2.6_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.6/M535v1.2.6_app.gz",
-  "app_sha256": "0833fbd85747b9c5b13138261b4ed892bdc6c53d3d972aecbd7a565e7c458edf",
-  "changelog": "Yeni Cam Ormani temasi (9 tema) + 30 dk saat dilimi (UTC-12..+14) otomatik gun dogumu/batimi."
+  "ver_code": 100207,
+  "ver_str": "1.2.7",
+  "min_base_ver": 100207,
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.7/M535v1.2.7_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.7/M535v1.2.7_app.gz",
+  "app_sha256": "a4abf14ab11e77c17e52be62383f9ad6d66736edabd80bef88d16d15c7d86020",
+  "changelog": "Otoyol + Uydu temalari (11 tema) + 96 derece sivil alacakaranlik ve Gunes Ofseti (-60..+90 dk)."
 }
