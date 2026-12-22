@@ -14,7 +14,7 @@
         "target_name": "usr.upgrade",
         "file": "M535v1.2.3_usr.upgrade",
         "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.3/M535v1.2.3_usr.upgrade",
-        "sha256": "9f8fba4fd824f64a1b2059682e73d533f73edfadd0228eb106e7401a022114d4",
+        "sha256": "9f8fba4fd824f64a1b2059682e73d533f73edfad0d228eb106e7401a022114d4",
         "rootfs_file": "M535_rootfs_clean.sqfs",
         "rootfs_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.3/M535_rootfs_clean.sqfs",
         "rootfs_sha256": "4226aabfefbc38deb77dd3de7f6d7e29e023be84d063bcffb8e4d17386767fc9",
