@@ -1,9 +1,9 @@
 {
-  "ver_code": 100203,
-  "ver_str": "1.2.3",
+  "ver_code": 100204,
+  "ver_str": "1.2.4",
   "min_base_ver": 100202,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.3/M535v1.2.3_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.3/M535v1.2.3_app.gz",
-  "app_sha256": "476bcf06119f74fd53f05ccec795aa5c7cbe126bc4ed36839ea546c4cf381492",
-  "changelog": "Kanyon saat boyutu %20 kucultuldu (F_S220). v1.2.2 uzerinden 313 KB hizli A/B OTA ile 3 sn'de kurulur."
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.4/M535v1.2.4_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.4/M535v1.2.4_app.gz",
+  "app_sha256": "cae48a6837e6aa5a2e1fe2cdce01bfdc0861944d28003f4505d1c6981524e794",
+  "changelog": "9 dil tam ceviri (86 yeni anahtar, tum bilgi/ayar/OTA metinleri). 324 KB hizli A/B OTA ile 3 sn'de kurulur."
 }
