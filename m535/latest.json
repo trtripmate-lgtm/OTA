@@ -1,9 +1,9 @@
 {
-  "ver_code": 100204,
-  "ver_str": "1.2.4",
-  "min_base_ver": 100202,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.4/M535v1.2.4_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.4/M535v1.2.4_app.gz",
-  "app_sha256": "cae48a6837e6aa5a2e1fe2cdce01bfdc0861944d28003f4505d1c6981524e794",
-  "changelog": "9 dil tam ceviri (86 yeni anahtar, tum bilgi/ayar/OTA metinleri). 324 KB hizli A/B OTA ile 3 sn'de kurulur."
+  "ver_code": 100205,
+  "ver_str": "1.2.5",
+  "min_base_ver": 100205,
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.5/M535v1.2.5_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.5/M535v1.2.5_app.gz",
+  "app_sha256": "60055b28f5b8df51d7503cb7bb711e05a79d35d1888f37d98de5b6e0cdc87562",
+  "changelog": "Yeni Sahil Yolu temasi (suya yansiyan saat, 4 isik dongusu, mavi tabela). Toplam 8 tema."
 }
