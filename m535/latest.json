@@ -1,9 +1,9 @@
 {
-  "ver_code": 100208,
-  "ver_str": "1.2.8",
+  "ver_code": 100209,
+  "ver_str": "1.2.9",
   "min_base_ver": 100208,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.8/M535v1.2.8_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.8/M535v1.2.8_app.gz",
-  "app_sha256": "5dba9cc1106138fefd62cd9830e4d256d6287f591647bd1bb1f3be759b897ed3",
-  "changelog": "2-JPG adaptif sahneler (28->16 dosya, +544 KB bos alan), C turuncu safak/gun batimi filtresi, 15 dk adimli hareketli gunes ve ay."
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.9/M535v1.2.9_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.9/M535v1.2.9_app.gz",
+  "app_sha256": "346dddb9af7563820eeddf353bd2435f72285c89af86dd90b9a7a157811bc887",
+  "changelog": "Gunes/ay dag ve deniz ufku arkasinda (SC_SKY), sabah/gun batimi kesintisiz baglanti, mordan turuncu-pembeye gun batimi."
 }
