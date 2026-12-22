@@ -1,9 +1,9 @@
 {
-  "ver_code": 100207,
-  "ver_str": "1.2.7",
-  "min_base_ver": 100207,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.7/M535v1.2.7_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.7/M535v1.2.7_app.gz",
-  "app_sha256": "a4abf14ab11e77c17e52be62383f9ad6d66736edabd80bef88d16d15c7d86020",
-  "changelog": "Otoyol + Uydu temalari (11 tema) + 96 derece sivil alacakaranlik ve Gunes Ofseti (-60..+90 dk)."
+  "ver_code": 100208,
+  "ver_str": "1.2.8",
+  "min_base_ver": 100208,
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.8/M535v1.2.8_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.8/M535v1.2.8_app.gz",
+  "app_sha256": "5dba9cc1106138fefd62cd9830e4d256d6287f591647bd1bb1f3be759b897ed3",
+  "changelog": "2-JPG adaptif sahneler (28->16 dosya, +544 KB bos alan), C turuncu safak/gun batimi filtresi, 15 dk adimli hareketli gunes ve ay."
 }
