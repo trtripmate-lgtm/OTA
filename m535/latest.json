@@ -1,9 +1,9 @@
 {
-  "ver_code": 100201,
-  "ver_str": "1.2.1",
-  "min_base_ver": 100200,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/M535v1.2.1_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.1/M535v1.2.1_app.gz",
-  "app_sha256": "cb1c0b322d294934076913901d2b4bf9a047783788cfecde148a540ddf966eb1",
-  "changelog": "Yeni Old School (Gece/Gunduz) temasi eklendi (13 tema). v1.2.0 uzerinden 279 KB A/B OTA ile 3 sn'de kurulur."
+  "ver_code": 100202,
+  "ver_str": "1.2.2",
+  "min_base_ver": 100202,
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.2/M535v1.2.2_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.2/M535v1.2.2_app.gz",
+  "app_sha256": "e846501125d427964b4e87ee5c6a93b0593f56a71d5ea4cba9584b86d0d21db1",
+  "changelog": "Yeni Kanyon temasi (4 isik dongusu, maskeli dev saat, mola motoru) + 7 eski tema kaldirildi (toplam 7 tema)."
 }
