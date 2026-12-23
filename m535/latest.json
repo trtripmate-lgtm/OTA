@@ -1,9 +1,9 @@
 {
-  "ver_code": 100211,
-  "ver_str": "1.2.11",
+  "ver_code": 100212,
+  "ver_str": "1.2.12",
   "min_base_ver": 100208,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.11/M535v1.2.11_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.11/M535v1.2.11_app.gz",
-  "app_sha256": "5d94348cc670ef325d7e8e2c2cdd587366cd221e010a5a82d91fba48ea9fdf19",
-  "changelog": "Yeni 5 sekmeli baloncuk cerceveli Ayarlar (Gorunum, Isik, Surus, CarPlay, Sistem), UTC saat dilimi (30 dk adim) ve 10 dk yuvarlama."
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.12/M535v1.2.12_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.12/M535v1.2.12_app.gz",
+  "app_sha256": "c8edb92ee7a18f4e88293513c0a4c475e9252bd324c7f13e113856771101bb06",
+  "changelog": "Yeni 5 sekmeli Ayarlar icin 9 dil tam ceviri (TM_LANG_N = 995) ve Wi-Fi OTA guncelleme notlarinda otomatik 4 satir kaydirma."
 }
