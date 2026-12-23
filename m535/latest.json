@@ -1,9 +1,9 @@
 {
-  "ver_code": 100209,
-  "ver_str": "1.2.9",
+  "ver_code": 100210,
+  "ver_str": "1.2.10",
   "min_base_ver": 100208,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.9/M535v1.2.9_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.9/M535v1.2.9_app.gz",
-  "app_sha256": "346dddb9af7563820eeddf353bd2435f72285c89af86dd90b9a7a157811bc887",
-  "changelog": "Gunes/ay dag ve deniz ufku arkasinda (SC_SKY), sabah/gun batimi kesintisiz baglanti, mordan turuncu-pembeye gun batimi."
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.10/M535v1.2.10_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.10/M535v1.2.10_app.gz",
+  "app_sha256": "6f6bf8326e862bd48b5101316fc2ba37a6e7200b8ab1a3f0f3eea2ea22c3f1b3",
+  "changelog": "Isik mantigi duzeltildi (gece acilis, Odak donusu, Hep gece), H_BRI modu bozmadan +10 artirir, gece saatleri 10 dk yuvarlanir."
 }
