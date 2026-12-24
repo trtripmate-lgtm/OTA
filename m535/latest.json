@@ -1,9 +1,9 @@
 {
-  "ver_code": 100212,
-  "ver_str": "1.2.12",
-  "min_base_ver": 100208,
-  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.12/M535v1.2.12_usr.upgrade",
-  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.12/M535v1.2.12_app.gz",
-  "app_sha256": "c8edb92ee7a18f4e88293513c0a4c475e9252bd324c7f13e113856771101bb06",
-  "changelog": "Yeni 5 sekmeli Ayarlar icin 9 dil tam ceviri (TM_LANG_N = 995) ve Wi-Fi OTA guncelleme notlarinda otomatik 4 satir kaydirma."
+  "ver_code": 100213,
+  "ver_str": "1.2.13",
+  "min_base_ver": 100213,
+  "url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.13/M535v1.2.13_usr.upgrade",
+  "app_url": "https://github.com/trtripmate-lgtm/OTA/releases/download/M535v1.2.13/M535v1.2.13_app.gz",
+  "app_sha256": "2bf5e90d5aada545d98ca609bb721ec44b48c3db35e019189384b38d971bd705",
+  "changelog": "14 tema: yeni Istanbul/Metropol/Kapadokya, yenilenen 5 tema, stok Old School, 10 dil Ride Play (TM_LANG_N=1071), sabit motor, guncelleme guvenligi."
 }
