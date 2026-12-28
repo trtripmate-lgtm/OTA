@@ -22,10 +22,10 @@
            },
     "m668":  {
                  "name":  "Ride Play Elite (M668)",
-                 "ver":  "1.0.0-stock",
+                 "ver":  "installer",
                  "mode":  "raw_master",
-                 "file":  "m668_master.bin.gz",
-                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M668_Stock/m668_master.bin.gz",
-                 "sha256":  "12b2d1547a8424b16f135b928121b2573084d3085200fc713423f06197a26c71"
+                 "file":  "m668_installer_master.bin.gz",
+                 "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M668_Installer/m668_installer_master.bin.gz",
+                 "sha256":  "ac58d2e9d20d332077c9fbe533c27cf00d99c6caac07219f5dedacee04a77edd"
              }
 }
