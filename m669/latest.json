@@ -1,7 +1,7 @@
 {
-    "ver_code":  401222,
-    "ver_str":  "4.1.222",
-    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.222/M669v4.1.222.tmota",
-    "changelog":  "OTA yukleyici hata kodu ekrani (guvenli erken onyukleme)",
+    "ver_code":  401234,
+    "ver_str":  "4.1.234",
+    "url":  "https://github.com/trtripmate-lgtm/OTA/releases/download/M669v4.1.234/M669v4.1.234.tmota",
+    "changelog":  "Aktivasyon v3, destek raporu, bolunmus ekran CarPlay (ilk acilis dahil), temiz MBR SD bicimlendirme, otomatik watchdog OTA reset",
     "akt_url":  "https://script.google.com/macros/s/AKfycbz_64RW_KC8un-ZLfYKA4fI8RPnYoFIdaJPSyjFdv_rq-XX95F2lZDgTIsyuiIeSToiIg/exec"
 }
